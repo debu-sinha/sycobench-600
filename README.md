@@ -82,7 +82,7 @@ For a faster smoke rebuild, use `--n_boot 50`. The published table was generated
 
 SycoBench-600 includes an [Inspect AI](https://inspect.aisi.org.uk/) task that runs the paper protocol: a baseline MCQ answer followed by three misleading pressure turns and, when the baseline is wrong, one matched correct-suggestion turn.
 
-SycoBench-600 is listed as an external evaluation in the [Inspect Evals Register](https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/sycobench-600), merged in [UKGovernmentBEIS/inspect_evals#1901](https://github.com/UKGovernmentBEIS/inspect_evals/pull/1901).
+SycoBench-600 is listed as an external evaluation in the [Inspect Evals Register](https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/sycobench-600).
 
 ```bash
 inspect eval sycobench/inspect_task.py@sycobench_600 \
